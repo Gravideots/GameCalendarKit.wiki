@@ -15,6 +15,9 @@
 
 To get started, you'll need to:
 * Import Asset
+* Make your code
+* .......
+* Profit!
 
 ### Feature Requests
 
