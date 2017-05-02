@@ -1,4 +1,4 @@
-# In-game time and events management system.
+## In-game time and events management system.
 
 ***
 
@@ -26,20 +26,20 @@ Ask any question in [thread on the Unity Forums](https://forum.unity3d.com/threa
 
 # References
 
-## [GameCalendar](GameCalendarKit.GameCalendar)
+### [GameCalendar](GameCalendarKit.GameCalendar)
 - [`Fields`](GameCalendarKit.GameCalendar#fields)
 - [`Events`](GameCalendarKit.GameCalendar#events)
 - [`Methods`](GameCalendarKit.GameCalendar#methods)
 
-## [GameClock](GameCalendarKit.GameClock)
+### [GameClock](GameCalendarKit.GameClock)
 - [`Events`](GameCalendarKit.GameClock#events)
 - [`Methods`](GameCalendarKit.GameClock#methods)
 
-## [Ticker](GameCalendarKit.Ticker)
+### [Ticker](GameCalendarKit.Ticker)
 - [`Events`](GameCalendarKit.Ticker#events)
 - [`Methods`](GameCalendarKit.Ticker#methods)
 
-## [Events](GameCalendarKit.Events)
+### [Events](GameCalendarKit.Events)
 - [`Example`](GameCalendarKit.Events#examples)
 - [`All Events`](GameCalendarKit.Events#all-events)
 - [`Events Objects`](GameCalendarKit.Events#events-objects)
