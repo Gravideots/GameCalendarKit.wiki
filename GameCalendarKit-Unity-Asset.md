@@ -1,4 +1,4 @@
-## In-game time and events management system.
+# In-game time and events management system.
 
 
 ***
