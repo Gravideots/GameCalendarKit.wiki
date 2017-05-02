@@ -1,5 +1,5 @@
-## EventsCollectionCreator editor extension, 
-which allows you to create event collection preset. 
+## EventsCollectionCreator editor extension 
+### Allows you to create event collection preset. 
 
 Find this tool in "Assets -> Game Calendar Kit -> Event Collection Creator"
 
