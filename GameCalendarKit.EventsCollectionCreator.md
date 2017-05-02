@@ -1,6 +1,8 @@
-EventsCollectionCreator is an a editor extension, that will help you create event collection before you start your game. 
+## EventsCollectionCreator is an editor extension, which allows you to create event collection preset. 
 
-It's also have a partial keyword that give you a possibility to extend current class and create your own realization.
+Find this tool in "Assets -> Game Calendar Kit -> Event Collection Creator"
+
+Use partial keyword to extend basic class and create your own realization.
 ```csharp
     public partial class EventsCollectionCreator : EditorWindow
 ```
@@ -24,4 +26,3 @@ It's also have a partial keyword that give you a possibility to extend current c
     partial void ShowEvents();
 ```
 
-You can find this tool in "Assets -> Game Calendar Kit -> Event Collection Creator"
