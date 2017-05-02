@@ -17,6 +17,10 @@ To get started, you'll need to:
 
 If you would like to request a new feature, please do so [using the issues](https://github.com/Gravideots/GameCalendarKit/issues)
 
+### Bugs
+
+If you find a bug or an error in the docs, please submit the issue to [our issue list](https://github.com/Gravideots/GameCalendarKit/issues).
+
 ### Support 
 Ask any question in [thread on the Unity Forums](https://forum.unity3d.com/threads/game-time-kit.467990/) 
 
