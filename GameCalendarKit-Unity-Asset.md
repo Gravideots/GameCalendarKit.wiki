@@ -1,5 +1,4 @@
-## Game Calendar Kit Unity asset 
-### In-game time and events management system.
+## In-game time and events management system.
 
 ==================================================================
 Using GameTimeKit asset you can easily
