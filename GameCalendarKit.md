@@ -9,11 +9,12 @@ Using GameTimeKit asset you can easily
 * Create custom in-game events from UnityEditor with two clicks, or use force of C# scripts. You can expand event class, to get exactly what you need. 
 
 ### Getting started
-==================================================================
+
 To get started, you'll need to:
+* Import Asset
 
 ### Feature Requests
-==================================================================
+
 If you would like to request a new feature, please do so [using the issues](https://github.com/Gravideots/GameCalendarKit/issues)
 
 # References
