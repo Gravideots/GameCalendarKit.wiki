@@ -2,7 +2,7 @@ GameCalendar is the successor of MonoBehaviour and provides the necessary set of
 
 ### Namespace
 
-GameCalendar contains in main GameTime namespace, don't forget to include it to your header.
+GameCalendar contains in main GameCalendarKit namespace, don't forget to include it to your header.
 
 ### `Fields`
 
