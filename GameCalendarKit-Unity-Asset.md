@@ -1,6 +1,8 @@
 ## In-game time and events management system.
 
-==================================================================
+
+***
+
 Using GameTimeKit asset you can easily
 * Create calendar in your game, set starting year, month, day, and time. 
 * Manage your timeline. Set how much real seconds contains one in-game second. Put the game on pause, speed up or slow down the flow of time as you need using a simple method call. 
