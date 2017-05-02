@@ -1,5 +1,7 @@
-### Game Calendar Kit is a Unity asset for management in-game time and events.
+## Game Calendar Kit Unity asset 
+### In-game time and events management system.
 
+==================================================================
 Using GameTimeKit asset you can easily
 * Create calendar in your game, set starting year, month, day, and time. 
 * Manage your timeline. Set how much real seconds contains one in-game second. Put the game on pause, speed up or slow down the flow of time as you need using a simple method call. 
@@ -9,6 +11,10 @@ Using GameTimeKit asset you can easily
 ### Getting started
 ==================================================================
 To get started, you'll need to:
+
+### Feature Requests
+==================================================================
+If you would like to request a new feature, please do so [using the issues](https://github.com/Gravideots/GameCalendarKit/issues)
 
 # References
 
