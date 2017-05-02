@@ -4,7 +4,7 @@ Can be used without GameCalendar to check time from start to end values.
 
 ### Namespace
 
-GameClock contains in GameTime.Clock namespace, don't forget to include it to your header if you use this class separately of GameCalendar.
+GameClock contains in GameCalendarKit.Clock namespace, don't forget to include it to your header if you use this class separately of GameCalendar.
 
 ### `Events`
 
