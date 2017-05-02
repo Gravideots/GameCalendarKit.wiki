@@ -24,4 +24,4 @@ It's also have a partial keyword that give you a possibility to extend current c
     partial void ShowEvents();
 ```
 
-You can finde this tool in "Assets -> Game Calendar Kit -> Event Collection Creator"
+You can find this tool in "Assets -> Game Calendar Kit -> Event Collection Creator"
