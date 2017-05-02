@@ -6,7 +6,7 @@ GameCalendar contains in main GameTime namespace, don't forget to include it to 
 
 ### `Fields`
 
-* BaseEventsCollection -  Pregenerated events ScriptableObject, you can find generator in menu GameTime -> Event Object Creator.  
+* BaseEventsCollection -  Pregenerated events ScriptableObject, you can find generator in menu "Assets/Game Calendar Kit/Event Collection Creator".  
 ```csharp
   public EventsCollection BaseEventsCollection;
 ```
