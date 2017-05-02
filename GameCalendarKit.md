@@ -6,6 +6,10 @@ Using GameTimeKit asset you can easily
 * Manage workday. Set start and end time. This is helpful for tycoon like games, and session based games(e.g. This Is The Police, Papers Please, This War of Mine). 
 * Create custom in-game events from UnityEditor with two clicks, or use force of C# scripts. You can expand event class, to get exactly what you need. 
 
+### Getting started
+==================================================================
+To get started, you'll need to:
+
 # References
 
 ## [GameCalendar](GameCalendarKit.GameCalendar)
