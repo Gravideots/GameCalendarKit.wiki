@@ -1,6 +1,5 @@
 # In-game time and events management system.
 
-
 ***
 
 ### Using GameTimeKit asset you can easily
@@ -17,6 +16,9 @@ To get started, you'll need to:
 ### Feature Requests
 
 If you would like to request a new feature, please do so [using the issues](https://github.com/Gravideots/GameCalendarKit/issues)
+
+### Support 
+Ask any question in [thread on the Unity Forums](https://forum.unity3d.com/threads/game-time-kit.467990/) 
 
 # References
 
