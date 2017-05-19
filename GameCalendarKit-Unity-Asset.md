@@ -17,7 +17,7 @@ To get started, you'll need to:
 * Import Asset
 * Open demo scene
 * Try it!
-* Need any help? Read [wiki](https://github.com/Gravideots/GameCalendarKit/wik)
+* Need any help? Read [wiki](https://github.com/Gravideots/GameCalendarKit/wik) or ask on the [Unity Forums](https://forum.unity3d.com/threads/game-time-kit.467990/)
 * Profit!
 
 ### Tutorial 
