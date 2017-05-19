@@ -19,6 +19,9 @@ To get started, you'll need to:
 * .......
 * Profit!
 
+### Tutorial 
+[Game Calendar Kit - Introduction](https://youtu.be/Hvwvuu1q85g)
+
 ### Feature Requests
 
 If you would like to request a new feature, please do so [using the issues](https://github.com/Gravideots/GameCalendarKit/issues)
