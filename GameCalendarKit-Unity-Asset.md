@@ -15,8 +15,9 @@
 
 To get started, you'll need to:
 * Import Asset
-* Write your code
-* .......
+* Open demo scene
+* Try it!
+* Need any help? Read [wiki](https://github.com/Gravideots/GameCalendarKit/wik)
 * Profit!
 
 ### Tutorial 
